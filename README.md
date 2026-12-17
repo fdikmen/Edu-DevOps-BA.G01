@@ -83,7 +83,7 @@ Tam liste: [04-devops/README.md](04-devops/README.md)
 
 ---
 
-## Depo yapısı
+## Repository yapısı
 
 ```text
 Edu-DevOps-BA.G01/
