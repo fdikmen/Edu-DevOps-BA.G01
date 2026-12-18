@@ -57,8 +57,6 @@ Tam ders listesi: [03-linux/README.md](03-linux/README.md) · [LPIC-1 Objectives
 101 → 102 → 103 → 104 → 105 Shell → 106 Desktop → 107 Admin → 108.1 Time → 108.2 Logging → 108.3 MTA → 108.4 CUPS → 109.1 Internet Protocols → 109.2 Persistent Network Configuration → 109.3 Basic Network Troubleshooting → 109.4 Client-Side DNS → 110.1 Security Administration → 110.2 Host Security
 ```
 
-> **Kapsam dışı:** 103.7 · 104.4 (disk quotas) — LPIC-1 5.0’da yok / bu seride işlenmiyor.
-
 ---
 
 ## 04 – DevOps
