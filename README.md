@@ -2,10 +2,6 @@
 
 **BA DevOps Eğitimi** · Grup 01
 
-Bilgisayar mimarisi → ağ → Linux → DevOps yolculuğu için ders notları ve özetler.
-
----
-
 ## Müfredat
 
 ```text
@@ -15,7 +11,7 @@ Bilgisayar mimarisi → ağ → Linux → DevOps yolculuğu için ders notları 
 | # | Modül | Klasör | Durum |
 | :---: | --- | --- | --- |
 | 01 | Computer Architecture | [`01-computer-architecture/`](01-computer-architecture/) | [Planlandı](01-computer-architecture/README.md) |
-| 02 | Network | [`02-network/`](02-network/) | [17 slayt özeti](02-network/README.md) |
+| 02 | Network | [`02-network/`](02-network/) | [17 özet](02-network/README.md) |
 | 03 | Linux · LPIC-1 | [`03-linux/`](03-linux/) | [31 ders · 101–110.2](03-linux/README.md) |
 | 04 | DevOps | [`04-devops/`](04-devops/) | [1 ders](04-devops/README.md) |
 
@@ -89,7 +85,6 @@ Edu-DevOps-BA.G01/
 ├── 02-network/                 # Network01–17 + kahoot
 ├── 03-linux/                   # LPIC 101–110.2 · 31 ders + komut tabloları
 ├── 04-devops/                  # 01 · Foundations
-└── Sunumlar/                   # ders sunumları
 ```
 
 ---
