@@ -55,7 +55,7 @@ Tam ders listesi: [03-linux/README.md](03-linux/README.md) · [LPIC-1 Objectives
 
 Tam liste: [04-devops/README.md](04-devops/README.md)
 
-İlk ders, geliştirme hızı ile operasyonel kararlılığı birleştirir: dört temel, SDLC, Waterfall ve Agile, Dev–Ops kopukluğu, sürekli entegrasyon ve sürekli teslimat.
+İlk ders, geliştirme hızı ile operasyonel kararlılığı birleştirir: dört temel, SDLC, Waterfall ve Agile, Dev–Ops kopukluğu, CI ve CD.
 
 | | |
 | --- | --- |
