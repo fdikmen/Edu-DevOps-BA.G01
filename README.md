@@ -65,7 +65,7 @@ Tam liste: [04-devops/README.md](04-devops/README.md)
 
 ## 01 – Architecture
 
-İçerik henüz yok; dizin ve README hazır.
+İçerik henüz yok.
 
 | Modül | README |
 | --- | --- |
